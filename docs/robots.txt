@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sapphirekocrochet.github.io/discoRD_fix/sitemap.xml
